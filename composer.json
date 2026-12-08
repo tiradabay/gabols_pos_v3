@@ -1,0 +1,9 @@
+{
+    "name": "gabols/pos-v3",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-openssl": "*",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}

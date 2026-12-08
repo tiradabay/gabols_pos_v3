@@ -1,0 +1,90 @@
+.orders-management-page .orders-page-subtext { margin: 5px 0 0; color: var(--c-muted); font-size: 13px; line-height: 1.5; }
+.orders-management-page .orders-tabs { gap: 8px; margin: 0 0 20px; }
+.orders-management-page .orders-tabs a { white-space: nowrap; }
+.orders-management-page .orders-tabs a[aria-current="page"] { color: var(--c-coffee-hover); border-color: #cbb7a6; background: #f3efec; }
+.orders-management-page .orders-history-title { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+.orders-management-page .orders-history-tabs { display: flex; gap: 6px; margin: 0 0 18px; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.orders-management-page .orders-history-tabs a { min-height: 34px; padding: 7px 16px; font-size: 13px; }
+.orders-management-page .orders-history-tabs a[aria-current="page"] { color: #fff; border-color: var(--c-coffee); background: var(--c-coffee); }
+.orders-management-page .orders-filter-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 150px 100px; align-items: center; gap: 12px; margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.orders-management-page .orders-filter-toolbar label { display: block; min-width: 0; margin: 0; }
+.orders-management-page .orders-control-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.orders-management-page .orders-filter-toolbar :is(input, select, button) { width: 100%; min-width: 0; height: 44px; min-height: 44px; margin: 0; padding: 0 13px; border-radius: 7px; font: inherit; font-size: 13px; line-height: normal; }
+.orders-management-page .orders-filter-toolbar :is(input, select) { color: var(--c-text); background: #fff; border: 1px solid #cfd2d6; }
+.orders-management-page .orders-filter-toolbar input::placeholder { color: var(--c-muted); opacity: 1; }
+.orders-management-page .orders-filter-toolbar button { font-weight: 600; }
+.orders-management-page .orders-results { margin: 10px 0 16px; font-size: 12px; }
+.orders-management-page [data-orders-search-status]:not([data-error]) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.orders-management-page [data-orders-search-status][data-error] { color: var(--c-danger); }
+.orders-management-page .orders-bulk-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 0 0 14px; }
+.orders-management-page .orders-bulk-actions label { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; }
+.orders-management-page [data-delete-selected] { margin-left: auto; }
+.orders-management-page :is([data-select-visible], [data-select-cancelled-order]) { width: 17px; height: 17px; min-height: 17px !important; margin: 0; vertical-align: middle; }
+.orders-management-page .orders-selection-column { width: 40px; }
+.orders-bulk-references { max-height: 150px; overflow-y: auto; padding-left: 20px; color: #656970; font-size: 12px; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+    .orders-management-page .cashier-orders-table td.orders-selection-column { width: auto; }
+    .orders-management-page .orders-bulk-actions { gap: 10px; }
+}
+@media (max-width: 640px) {
+    .orders-management-page .orders-filter-toolbar { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+
+.pending-review-dialog { width: min(640px, calc(100% - 32px)); height: fit-content; max-height: calc(100dvh - 40px); font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.pending-review-dialog .pos-gcash-dialog-header { align-items: flex-start; padding: 22px 26px 18px; }
+.pending-review-dialog .payment-eyebrow { margin: 0 0 6px; color: #895b38; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+.pending-review-dialog .pos-gcash-dialog-header h2 { font-size: 23px; font-weight: 700; letter-spacing: -.5px; }
+.pending-review-dialog .payment-reference { margin: 6px 0 0; color: #656970; font-size: 12px; overflow-wrap: anywhere; }
+.pending-review-dialog [data-close-pending-review] { flex: 0 0 auto; width: 34px; min-height: 34px; padding: 0; font-size: 22px; }
+.pending-review-body { min-height: 0; overflow-y: auto; padding: 24px 26px; background: #fafafa; }
+.pending-review-dialog .cash-modal-summary-title { margin: 0 0 18px; font-size: 14px; font-weight: 700; }
+.pending-review-dialog .pending-order-reference { display: none; }
+.pending-review-dialog .payment-lines { margin: 0 0 20px; }
+.pending-review-dialog .payment-line { display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; border-bottom: 1px solid #e1e3e6; }
+.pending-review-dialog .payment-line:first-child { padding-top: 0; }
+.pending-review-dialog .payment-line-copy { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.pending-review-dialog .payment-line-copy strong { font-size: 14px; font-weight: 700; }
+.pending-review-dialog .payment-line-copy span { color: #656970; font-size: 12px; line-height: 1.6; }
+.pending-review-dialog .payment-line-amount { font-size: 14px; white-space: nowrap; }
+.pending-review-dialog .payment-change { display: flex; justify-content: space-between; gap: 12px; margin: 12px 0; font-size: 13px; color: #656970; }
+.pending-review-dialog .payment-change strong { color: #25282d; }
+.pending-review-dialog .payment-total { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 18px 0 0; padding-top: 16px; border-top: 1px dashed #d5d7da; font-size: 16px; }
+.pending-review-dialog .payment-total strong { color: #895b38; font-size: 24px; }
+.pending-review-footer { display: grid; flex: 0 0 auto; grid-template-columns: 1fr auto; align-items: center; gap: 12px; padding: 18px 26px; border-top: 1px solid #e1e3e6; }
+.pending-review-footer .status-badge { justify-self: start; }
+.pending-review-footer .pos-payment-options { display: flex; gap: 8px; margin: 0; }
+.pending-review-footer [data-pending-method-message] { margin: 0; font-size: 12px; color: #656970; }
+.pending-review-footer [data-pending-method-message].is-error { color: #a42f2f; }
+.pending-review-dialog button { font-family: inherit; }
+.paid-order-review-dialog { width: min(860px, calc(100% - 32px)); }
+.paid-order-review-dialog .paid-order-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 24px; margin: 0 0 22px; }
+.paid-order-meta div { min-width: 0; }
+.paid-order-meta dt { color: #656970; font-size: 11px; margin-bottom: 4px; }
+.paid-order-meta dd { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
+.paid-order-review-dialog .table-shell { min-width: 0; }
+.paid-order-review-dialog .paid-order-items { width: 100%; min-width: 0; font-size: 12px; }
+.paid-order-items th, .paid-order-items td { padding: 12px 9px; overflow-wrap: anywhere; }
+.paid-order-review-dialog .paid-order-receipt-action { display: flex; margin-top: 22px; }
+@media (max-width: 640px) {
+    .paid-order-review-dialog .paid-order-meta { grid-template-columns: minmax(0, 1fr); }
+    .paid-order-review-dialog .paid-order-items, .paid-order-items tbody, .paid-order-items tr, .paid-order-items td { display: block; width: 100%; }
+    .paid-order-items thead { display: none; }
+    .paid-order-items tr { padding: 8px 0; border-bottom: 1px solid #e1e3e6; }
+    .paid-order-items td { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 10px; padding: 7px 0; border: 0; }
+    .paid-order-items td::before { content: attr(data-label); color: #656970; font-size: 11px; }
+}
+.pending-review-dialog button:focus-visible { outline: 2px solid #895b38; outline-offset: 2px; }
+.cancelled-delete-dialog { width: min(460px, calc(100% - 32px)); padding: 22px; border: 1px solid #d5d7da; border-radius: 12px; color: #25282d; background: #fff; }
+.cancelled-delete-dialog::backdrop { background: rgb(24 26 29 / 55%); }
+.cancelled-delete-dialog header, .cancelled-delete-dialog footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.cancelled-delete-dialog h2 { margin: 0; font-size: 18px; line-height: 1.4; }
+.cancelled-delete-dialog header button { flex: 0 0 auto; }
+.cancelled-delete-dialog .cancelled-delete-reference { overflow-wrap: anywhere; color: #656970; font-size: 13px; }
+.cancelled-delete-dialog footer { justify-content: flex-end; margin-top: 22px; flex-wrap: wrap; }
+@media (max-width: 480px) {
+    .pending-review-dialog { width: calc(100% - 16px); max-height: calc(100dvh - 24px); }
+    .pending-review-dialog .pos-gcash-dialog-header, .pending-review-body, .pending-review-footer { padding: 18px; }
+    .pending-review-dialog .pos-gcash-dialog-header h2 { font-size: 20px; }
+    .pending-review-footer { gap: 10px; }
+    .pending-review-footer [data-pending-method-message] { max-width: 170px; }
+}

@@ -1,0 +1,99 @@
+:root{--ink:#1F2937;--muted:#6B7280;--line:#E5E7EB;--coffee:#8B5E3C;--paper:#ffffff;--danger:#9f302a;font-family:Inter,"Segoe UI",sans-serif;color:var(--ink);background:#F3F4F6;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}a,button,input{font:inherit}a{color:var(--coffee)}button,a,input{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b89973;outline-offset:3px}.payment-topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 5%;border-bottom:1px solid var(--line);background:var(--paper)}.payment-topbar>span{font-size:.85rem;color:var(--muted)}.payment-brand{text-decoration:none;font-weight:850;letter-spacing:.1em}.payment-brand small{display:block;font-size:.62rem;margin-top:3px;letter-spacing:.18em}.checkout-layout{max-width:1100px;margin:40px auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}.payment-card{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 6px 22px #4c352008}.payment-eyebrow{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 9px}h1,h2{line-height:1.2;margin:0 0 12px;letter-spacing:-.025em}h1{font-size:1.8rem}h2{font-size:1.45rem}.payment-reference{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.payment-lines{margin:24px 0}.payment-line{display:flex;align-items:start;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);break-inside:avoid}.payment-line-copy{min-width:0;overflow-wrap:anywhere}.payment-line-copy strong,.payment-line-copy span{display:block}.payment-line-copy span{font-size:.79rem;line-height:1.55;color:var(--muted);margin-top:2px}.payment-line-amount{flex-shrink:0;font-variant-numeric:tabular-nums;font-size:.9rem}.payment-total,.payment-change{display:flex;align-items:center;justify-content:space-between;gap:16px}.payment-total{font-size:1.25rem;padding:14px 0}.payment-total strong{font-variant-numeric:tabular-nums}.payment-muted{font-size:.8rem;line-height:1.6;color:var(--muted)}.payment-link{display:inline-block;font-size:.85rem;padding:8px 0;text-underline-offset:3px}.cash-payment label{display:flex;justify-content:space-between;font-size:.86rem;font-weight:650;margin:24px 0 8px}.cash-payment input:not([type=hidden]){display:block;width:100%;min-height:54px;border:1px solid #aaaaaa;border-radius:9px;background:white;padding:12px 14px;font-size:1.4rem;font-variant-numeric:tabular-nums}.payment-change{margin:20px 0 12px;padding:16px 0;border-bottom:1px solid var(--line)}.payment-change output{font-size:1.4rem;font-weight:750;color:var(--coffee)}.payment-button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:12px 18px;color:white;background:var(--coffee);border:1px solid var(--coffee);border-radius:9px;font-weight:650;cursor:pointer;text-decoration:none}.cash-payment .payment-button{width:100%;margin:10px 0}.payment-button:disabled{opacity:.48;cursor:not-allowed}.payment-error{padding:14px;border:1px solid #efc6bc;border-radius:8px;background:#fff1ed;color:var(--danger);font-size:.87rem;line-height:1.5}.receipt-actions{display:flex;gap:24px;align-items:center;justify-content:center;margin:26px 16px}.receipt-sheet{width:min(100% - 32px,420px);margin:24px auto 48px;padding:32px;background:white;border:1px solid var(--line);box-shadow:0 14px 48px #3c291112}.receipt-brand{text-align:center}.receipt-monogram{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid var(--coffee);border-radius:50%;font-weight:800;color:var(--coffee);margin-bottom:12px}.receipt-brand h1{font-size:1.7rem;letter-spacing:.08em;margin-bottom:5px}.receipt-brand p{font-size:.65rem;letter-spacing:.16em;margin:8px 0}.receipt-brand .receipt-paid{display:inline-block;padding:7px 12px;background:#eeeeee;border-radius:4px;font-weight:750;letter-spacing:.1em;margin:18px 0}.receipt-meta{font-size:.74rem;border-top:1px dashed #c9c9c9;border-bottom:1px dashed #c9c9c9;padding:12px 0;margin:8px 0}.receipt-meta div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;margin:6px 0}.receipt-meta dt{color:var(--muted)}.receipt-meta dd{margin:0;overflow-wrap:anywhere}.receipt-sheet .payment-lines{margin:8px 0}.receipt-sheet .payment-line-copy strong{font-size:.83rem}.receipt-sheet .payment-line-copy span{font-size:.7rem}.receipt-sheet .payment-line-amount{font-size:.8rem}.receipt-amounts>div{display:flex;justify-content:space-between;gap:12px;margin:12px 0;font-size:.83rem}.receipt-amounts .payment-total{font-size:1.15rem;border-bottom:1px dashed #c9c9c9;padding-bottom:16px}.receipt-footer{text-align:center;border-top:1px dashed #c9c9c9;margin-top:24px;padding-top:18px;font-size:.78rem;line-height:1.6}.receipt-footer strong,.receipt-footer small{display:block}.receipt-footer small{color:var(--muted);font-size:.65rem;margin-top:12px}
+@media(max-width:760px){.checkout-layout{grid-template-columns:1fr;margin:20px auto;padding:0 14px;gap:16px}.payment-card{padding:22px}.payment-topbar{padding:16px}.payment-topbar>span{font-size:.72rem}.receipt-actions{gap:14px;flex-wrap:wrap}.receipt-sheet{padding:24px}.payment-line{gap:12px}}
+@media print{@page{size:auto;margin:4mm}:root,body{background:white!important;color:black!important}.receipt-actions,.payment-topbar{display:none!important}.receipt-sheet{width:72mm;max-width:100%;margin:0 auto;padding:0;border:0;box-shadow:none}.receipt-paid{background:none!important}.receipt-sheet .payment-line{break-inside:avoid}.receipt-sheet *{color:black!important}.receipt-meta,.receipt-footer{break-inside:avoid}}
+
+/* Shared receipt screen controls and branding; checkout and POS are unchanged. */
+:is(body.receipt-body, dialog.receipt-modal) { font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif; }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-sheet { margin: 24px auto 0; box-shadow: none; }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-logo {
+    display: block;
+    width: 144px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 12px;
+    object-fit: contain;
+}
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 12px;
+    width: min(calc(100% - 32px), 420px);
+    margin: 16px auto 32px;
+}
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions :is(.payment-link, .payment-button) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 42px;
+    margin: 0;
+    padding: 10px 14px;
+    border: 1px solid var(--c-coffee, var(--coffee));
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    box-shadow: none;
+    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions .payment-link { background: #fff; color: var(--c-coffee, var(--coffee)); }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions .payment-link:hover { background: var(--c-soft, #f0f0f0); color: var(--c-coffee-hover, #483225); }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions .payment-button { background: var(--c-coffee, var(--coffee)); color: #fff; }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions .payment-button:hover { background: var(--c-coffee-hover, #483225); border-color: var(--c-coffee-hover, #483225); }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions :is(.payment-link, .payment-button):active { background: var(--ink); color: #fff; }
+:is(body.receipt-body, dialog.receipt-modal) .receipt-actions :is(.payment-link, .payment-button):focus-visible { outline: 2px solid var(--c-coffee, var(--coffee)); outline-offset: 3px; }
+@media (max-width: 420px) {
+    :is(body.receipt-body, dialog.receipt-modal) .receipt-actions { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    :is(body.receipt-body, dialog.receipt-modal) .receipt-actions :is(.payment-link, .payment-button) { transition: none; }
+}
+@media print {
+    :is(body.receipt-body, dialog.receipt-modal) > :not(.receipt-sheet) { display: none !important; }
+    :is(body.receipt-body, dialog.receipt-modal) .receipt-sheet { width: 72mm; max-width: 100%; margin: 0 auto; padding: 0; border: 0; box-shadow: none; }
+    :is(body.receipt-body, dialog.receipt-modal) .receipt-logo { width: 32mm; max-width: 100%; height: auto; margin: 0 auto 3mm; }
+    :is(body.receipt-body, dialog.receipt-modal) .receipt-brand,
+    :is(body.receipt-body, dialog.receipt-modal) .receipt-amounts > div { break-inside: avoid; }
+}
+
+/* Immediate post-payment receipt uses the existing saved receipt presentation. */
+body.receipt-modal-open { overflow: hidden; }
+dialog.receipt-modal { width: min(480px, calc(100% - 32px)); max-width: none; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 12px; background: #fff; color: var(--ink); box-shadow: 0 20px 60px #241a1433; overflow: hidden; }
+dialog.receipt-modal[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+dialog.receipt-modal::backdrop { background: #20181099; }
+dialog.receipt-modal .receipt-sheet { width: 100%; min-height: 0; margin: 0; padding: 24px; border: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+dialog.receipt-modal .receipt-actions { width: calc(100% - 48px); max-width: 420px; margin: 12px auto 20px; }
+.cashier-checkout dialog.receipt-modal .receipt-sheet .payment-lines { margin: 8px 0; }
+.cashier-checkout dialog.receipt-modal .receipt-sheet .payment-line { padding: 11px 0; }
+.cashier-checkout dialog.receipt-modal .receipt-sheet .payment-line-copy strong { font-size: .81rem; }
+.cashier-checkout dialog.receipt-modal .receipt-sheet .payment-line-copy span { font-size: .69rem; line-height: 1.55; }
+.cashier-checkout dialog.receipt-modal .receipt-sheet .payment-line-amount { font-size: .8rem; }
+@media print {
+    body.receipt-modal-open > :not(dialog.receipt-modal) { display: none !important; }
+    body.payment-body.receipt-modal-open { min-height: 0; height: auto; overflow: visible; }
+    dialog.receipt-modal[open] { display: block !important; position: static; width: 100%; max-width: 100%; height: auto; max-height: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; overflow: visible; }
+    dialog.receipt-modal::backdrop { display: none; background: transparent; }
+    dialog.receipt-modal .receipt-sheet { width: 72mm; max-width: 100%; height: auto; max-height: none; margin: 0 auto; padding: 0; overflow: visible; }
+    dialog.receipt-modal .receipt-actions { display: none !important; }
+}
+
+/* Configured merchant text is shared by screen, modal and existing 72mm print content. */
+.receipt-sheet .receipt-brand .receipt-store-name { font-size: .88rem; font-weight: 700; line-height: 1.4; letter-spacing: normal; margin: 4px 0; overflow-wrap: anywhere; }
+.receipt-sheet .receipt-merchant-text { white-space: pre-line; overflow-wrap: anywhere; font-size: .74rem; line-height: 1.55; letter-spacing: normal; margin: 4px 0; }
+
+/* Changed checkout totals require a separate review; common checkout layout is unchanged. */
+.checkout-total-change{margin:16px 0;padding:14px;border:1px solid #d8c4aa;border-radius:8px;background:#faf7f2;color:#292725}
+.checkout-total-change h3{margin:0 0 10px;font-size:1rem}
+.checkout-total-change dl{margin:0;display:grid;gap:8px}
+.checkout-total-change dl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.checkout-total-change dd{margin:0;font-weight:600}
+.checkout-total-change p{font-size:.875rem;line-height:1.5;margin:12px 0 0}
+.checkout-total-ack{display:flex!important;align-items:flex-start;gap:10px;margin:14px 0;font-size:.875rem;line-height:1.5}
+.cash-payment .checkout-total-ack input[type="checkbox"]{width:16px!important;height:16px;min-height:0;padding:0;flex:none;margin:3px 0 0;accent-color:#795236}

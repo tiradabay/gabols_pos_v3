@@ -1,0 +1,134 @@
+/* Login presentation only; authentication and shared application styles are untouched. */
+body.auth-body {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 32px 20px;
+    background: var(--bg);
+    font-family: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.auth-body .auth-shell {
+    width: min(920px, 100%);
+    min-height: 500px;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 36px rgb(31 41 55 / 7%);
+}
+.auth-body .brand-panel {
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 40px 32px;
+    background: var(--sidebar);
+    color: #fff;
+    text-align: center;
+}
+.auth-body .brand-panel::after { content: none; }
+.auth-body .login-brand-logo {
+    width: 244px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    margin: 0 0 14px;
+}
+.auth-body .brand-panel h1 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    line-height: 1.4;
+}
+.auth-body .brand-panel p {
+    max-width: 28ch;
+    margin: 20px 0 0;
+    color: var(--sidebar-muted);
+    font-size: .875rem;
+    line-height: 1.65;
+}
+.auth-body .login-panel { min-width: 0; padding: 44px 48px; background: #fff; }
+.auth-body .login-panel > * { width: 100%; max-width: 360px; margin-left: auto; margin-right: auto; }
+.auth-body .login-header { margin-bottom: 26px; }
+.auth-body .login-header h2 { margin: 0; color: var(--text); font-size: 2rem; font-weight: 700; letter-spacing: -.035em; line-height: 1.2; }
+.auth-body .login-header p { margin: 9px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.auth-body .login-form { gap: 18px; margin-top: 0; min-width: 0; }
+.auth-body .login-form label { gap: 8px; color: var(--text); font-size: .875rem; font-weight: 600; }
+.auth-body .login-form input {
+    min-width: 0;
+    min-height: 48px;
+    padding: 0 13px;
+    border: 1px solid #d5d9dd;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text);
+    font-size: 1rem;
+}
+.auth-body .login-form input::placeholder { color: #787d84; }
+.auth-body .login-form input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgb(139 94 60 / 12%); }
+.auth-body .login-password-field { display: grid; gap: 8px; min-width: 0; }
+.auth-body .login-password-wrap { position: relative; min-width: 0; }
+.auth-body .login-password-wrap.has-toggle input { padding-right: 56px; }
+.auth-body .login-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 44px;
+    min-height: 44px;
+    padding: 10px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+}
+.auth-body .login-password-toggle[hidden],
+.auth-body .login-password-toggle [hidden] { display: none; }
+.auth-body .login-password-toggle:hover { background: var(--hover); }
+.auth-body .login-password-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+.auth-body .login-form .primary-button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 4px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #fff;
+    box-shadow: none;
+    font-size: .9375rem;
+    font-weight: 700;
+}
+.auth-body .login-form .primary-button:hover { background: #754b2e; transform: none; box-shadow: none; }
+.auth-body .login-form .primary-button:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.auth-body .login-form .primary-button:disabled { background: #e5e7eb; color: #6b7280; cursor: not-allowed; }
+.auth-body .login-recovery-link { margin-top: -8px; text-align: right; font-size: .875rem; }
+.auth-body .login-recovery-link a { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.auth-body .login-recovery-link a:hover { color: #754b2e; }
+.auth-body .login-recovery-link a:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 2px; }
+.auth-body .flash-message { margin-bottom: 20px; padding: 10px 12px; border-radius: 8px; font-size: .8125rem; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; }
+.auth-body .flash-message.success { color: #2d6548; background: #edf4ef; border-color: #d5e5da; }
+.auth-body .flash-message.error { color: #9c453c; background: #fbefec; border-color: #eddbd7; }
+@media (max-width: 800px) {
+    .auth-body .auth-shell { min-height: 0; max-width: 500px; grid-template-columns: minmax(0, 1fr); }
+    .auth-body .brand-panel { padding: 26px 28px; }
+    .auth-body .login-brand-logo { width: 210px; margin-bottom: 8px; }
+    .auth-body .brand-panel h1 { font-size: .9375rem; }
+    .auth-body .brand-panel p { margin-top: 12px; font-size: .8125rem; }
+    .auth-body .login-panel { padding: 32px; }
+}
+@media (max-width: 640px) {
+    body.auth-body { padding: 20px 16px; }
+    .auth-body .brand-panel { padding: 22px 24px; }
+    .auth-body .login-brand-logo { width: 190px; }
+    .auth-body .brand-panel h1 { font-size: .875rem; }
+    .auth-body .brand-panel p { display: none; }
+    .auth-body .login-panel { padding: 28px 24px; }
+    .auth-body .login-header { margin-bottom: 24px; }
+    .auth-body .login-header h2 { font-size: 1.75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .auth-body .login-form input, .auth-body .login-form .primary-button { transition: none; }
+}

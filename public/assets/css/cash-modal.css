@@ -1,0 +1,56 @@
+.cashier-checkout :is(.cash-modal-summary-title, .cash-modal-tax-row, .cash-modal-quick) { display: none; }
+.cashier-body.cashier-checkout.cash-modal-embedded {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #25282d;
+    background: #fff;
+}
+.cashier-body.cashier-checkout.cash-modal-embedded :is(input, button, output) { font-family: inherit; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    align-items: stretch;
+}
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-layout > .payment-card { min-width: 0; padding: 26px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary { background: #fafafa; border-right: 1px solid #e1e3e6; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment { border-top: 0 !important; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary > :is(.payment-eyebrow, .checkout-review-header, .payment-link),
+.cashier-body.cashier-checkout.cash-modal-embedded .pending-order-reference,
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment > .payment-link { display: none; }
+.cashier-body.cashier-checkout.cash-modal-embedded .pending-integrity-review { margin: 0; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-summary-title { display: block; margin: 0 0 18px; font-size: 14px; font-weight: 700; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-lines { margin: 0 0 20px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-line { gap: 14px; padding: 12px 0; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-line:first-child { padding-top: 0; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-line-copy strong { font-size: 14px; font-weight: 700; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-line-copy span { color: #656970; font-size: 12px; line-height: 1.6; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-line-amount { font-size: 14px; white-space: nowrap; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary .payment-change { display: flex; justify-content: space-between; gap: 12px; margin: 12px 0; font-size: 13px; color: #656970; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary .payment-change strong { color: #25282d; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary .payment-total { margin: 18px 0 0; padding-top: 16px; border-top: 1px dashed #d5d7da; font-size: 16px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary .payment-total strong { color: #895b38; font-size: 24px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .payment-muted { color: #656970; font-size: 11px; line-height: 1.7; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment > .payment-eyebrow { margin: 0 0 18px; padding: 12px 14px; border: 1px solid #e5ded7; border-radius: 9px; background: #f3efec; color: #70472b; font-size: 11px; font-weight: 700; letter-spacing: .5px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment h2 { margin: 0 0 18px; font-size: 14px; font-weight: 700; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment label { margin: 0 0 8px; font-size: 12px; font-weight: 700; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-cash-field { height: 50px; border: 1px solid #bfc2c6; border-radius: 9px; padding: 0 14px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-cash-field:focus-within { border-color: #895b38; outline: 3px solid #eee8e2; outline-offset: 0; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment .checkout-cash-field input { min-width: 0; font-size: 20px; font-weight: 650; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-quick { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0 20px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-quick button { min-height: 34px; padding: 7px 10px; border: 1px solid #d9dadd; border-radius: 7px; background: #fff; color: #50545b; font-size: 11px; font-weight: 600; cursor: pointer; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-quick button:hover:not(:disabled) { border-color: #895b38; background: #f3efec; color: #70472b; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-quick button:focus-visible { outline: 2px solid #895b38; outline-offset: 2px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-change { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 10px; padding: 16px; border: 1px solid #e1e3e6; border-radius: 10px; background: #f4f4f5; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-change span { color: #656970; font-size: 12px; font-weight: 600; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-modal-change output { color: #895b38; font-size: 23px; font-weight: 700; }
+.cashier-body.cashier-checkout.cash-modal-embedded [data-checkout-status] { min-height: 36px; margin: 10px 0 12px; }
+.cashier-body.cashier-checkout.cash-modal-embedded .cash-payment .payment-button { min-height: 47px; margin: 0; font-size: 13px; }
+@media (max-width: 760px) {
+    .cashier-body.cashier-checkout.cash-modal-embedded .checkout-layout { grid-template-columns: minmax(0, 1fr); }
+    .cashier-body.cashier-checkout.cash-modal-embedded .checkout-layout > .payment-card { padding: 21px; }
+    .cashier-body.cashier-checkout.cash-modal-embedded .checkout-summary { border-right: 0; border-bottom: 1px solid #e1e3e6; }
+}

@@ -1,0 +1,115 @@
+/* Admin shell presentation. The shared POS keeps its existing Cashier palette. */
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) {
+    --card: #FFFFFF;
+    --success: #397153;
+    --success-soft: #EDF4EF;
+    --warning: #966A25;
+    --warning-soft: #FBF4E6;
+    --danger: #AD5149;
+    --danger-soft: #FBEFEB;
+    --shadow: 0 2px 6px rgba(44, 29, 20, .025);
+    --radius: 10px;
+    background: var(--bg);
+    font-family: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .app-main { background: var(--bg); }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .topbar { background: #FFFFFF; border-bottom: 1px solid var(--line); box-shadow: none; }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) :is(.panel-section, .stat-card) { background: #FFFFFF; border-color: var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) :is(.primary-button, .small-button) { border-radius: 6px; box-shadow: none; transform: none; }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .primary-button { background: var(--primary); }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .primary-button:hover { background: #7F4B2C; }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .small-button { background: #FFFFFF; border-color: var(--line); color: var(--primary-dark); }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .small-button:hover { background: var(--hover); border-color: #c9c9c9; }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .small-button.is-selected { background: var(--primary-dark); border-color: var(--primary-dark); color: #FFFFFF; }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) .small-button.danger-button { color: var(--danger); }
+:is(body.admin-body:not(.cashier-body), body.cashier-dashboard) :is(button, a, input, select, textarea):focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+
+/* Shared charcoal navigation: independent of role names, scope and page body classes. */
+body.dashboard-body .app-sidebar {
+    /* Component-scoped tokens keep all role/page palettes identical without recoloring content. */
+    --sidebar: #2F343B;
+    --sidebar-hover: #3A4048;
+    --sidebar-strong: #454C55;
+    --sidebar-text: #FFFFFF;
+    --sidebar-muted: #C7CBD1;
+    font-family: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    width: 280px;
+    min-width: 280px;
+    min-height: 0;
+    padding: 20px 14px 14px;
+    overflow: hidden;
+    background: var(--sidebar);
+    color: var(--sidebar-text);
+    border-right: 1px solid var(--sidebar-hover);
+}
+body.dashboard-body .app-sidebar .sidebar-nav {
+    flex: 1 1 auto;
+    min-height: 0;
+    gap: 3px;
+    margin-top: 14px;
+    padding: 0 4px 12px 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--sidebar-muted) transparent;
+}
+body.dashboard-body .app-sidebar .nav-item {
+    min-height: 40px;
+    gap: 8px;
+    padding: 7px 10px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    color: var(--sidebar-text);
+    font-size: .90625rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-weight: 500;
+    line-height: 1.35;
+    box-shadow: none;
+    transform: none;
+    transition: background-color 120ms ease, border-color 120ms ease;
+}
+body.dashboard-body .app-sidebar :is(a, button).nav-item:hover { background: var(--sidebar-hover); }
+body.dashboard-body .app-sidebar .nav-item.active { background: var(--sidebar-strong); border-color: transparent; color: var(--sidebar-text); font-weight: 600; }
+body.dashboard-body .app-sidebar a.nav-item.active:hover { background: var(--sidebar-strong); color: var(--sidebar-text); }
+body.dashboard-body .app-sidebar :is(a, button).nav-item:focus-visible { outline: 2px solid var(--sidebar-muted); outline-offset: -2px; }
+body.dashboard-body .app-sidebar .admin-nav-group { flex: 0 0 auto; }
+body.dashboard-body .app-sidebar .admin-nav-chevron { margin-left: auto; padding-left: 8px; color: inherit; opacity: .75; font-size: .9rem; font-weight: 400; }
+body.dashboard-body .app-sidebar .admin-nav-submenu {
+    display: grid;
+    gap: 1px;
+    margin: 4px 0 4px 12px;
+    padding: 0 0 0 12px;
+    border-left: 1px solid rgba(199, 203, 209, .28);
+    list-style: none;
+}
+body.dashboard-body .app-sidebar .admin-nav-submenu[hidden] { display: none; }
+body.dashboard-body .app-sidebar .admin-subnav-item { min-height: 34px; padding: 6px 10px; font-size: .84375rem; color: var(--sidebar-muted); font-weight: 400; }
+body.dashboard-body .app-sidebar .admin-subnav-item.active { background: var(--sidebar-strong); border-color: transparent; color: var(--sidebar-text); }
+body.dashboard-body .app-sidebar a.admin-subnav-item.active:hover { background: var(--sidebar-strong); color: var(--sidebar-text); }
+body.dashboard-body .app-sidebar .sidebar-footer { flex: 0 0 auto; padding-top: 10px; border-top: 1px solid rgba(199, 203, 209, .2); }
+body.dashboard-body .app-sidebar .logout-form { display: flex; width: 100%; }
+body.dashboard-body .app-sidebar .sidebar-logout { margin-top: 10px; width: 100%; background: transparent; text-align: left; font-family: inherit; cursor: pointer; }
+body.dashboard-body .app-sidebar .sidebar-user { margin: 8px 0 0; padding: 8px 10px 0; border: 0; border-radius: 0; background: transparent; }
+body.dashboard-body .app-sidebar .sidebar-user span { font-size: .75rem; color: var(--sidebar-muted); letter-spacing: .04em; }
+body.dashboard-body .app-sidebar .sidebar-user strong { margin-top: 4px; font-size: .875rem; font-weight: 700; color: var(--sidebar-text); overflow-wrap: anywhere; }
+body.dashboard-body .app-sidebar .sidebar-menu-icon { color: var(--sidebar-muted); display: block; flex: 0 0 18px; width: 18px; height: 18px; min-width: 18px; max-width: 18px; }
+body.dashboard-body .app-sidebar .nav-item.active .sidebar-menu-icon { color: var(--sidebar-text); }
+body.dashboard-body .app-sidebar .brand-block.sidebar-brand { justify-content: center; gap: 0; padding: 4px 0 16px; }
+body.dashboard-body .app-sidebar .sidebar-brand { border-color: rgba(199, 203, 209, .2); }
+body.dashboard-body .app-sidebar .sidebar-brand-logo { display: block; width: 192px; max-width: 100%; height: auto; object-fit: contain; filter: brightness(0) invert(1); opacity: .96; }
+body.dashboard-body .app-sidebar::before,
+body.dashboard-body .app-sidebar::after { content: none; display: none; }
+@media (max-width: 900px) {
+    body.dashboard-body .app-sidebar { width: min(86vw, 300px); min-width: 0; padding-top: 64px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    body.dashboard-body .app-sidebar .nav-item { transition: none; }
+}
+
+/* Drawer controls are navigation presentation; surrounding headers keep their own theme. */
+body.dashboard-body .sidebar-toggle { color: #2F343B; background: #FFFFFF; border-color: #E5E7EB; }
+body.dashboard-body .sidebar-toggle:hover { background: #F3F4F6; }
+body.dashboard-body .sidebar-toggle:focus-visible { outline: 2px solid #2F343B; outline-offset: 3px; }

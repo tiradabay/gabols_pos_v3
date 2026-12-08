@@ -1,0 +1,84 @@
+/* Settings pages only; shared Admin shell and coffee palette are retained. */
+.admin-settings { min-width: 0; }
+.admin-settings .settings-panel { min-width: 0; padding: 20px; border-radius: 8px; box-shadow: none; }
+.admin-settings .panel-header { gap: 12px; align-items: flex-start; }
+.admin-settings h2 { font-size: 1rem; }
+.admin-settings h3 { margin: 0 0 6px; font-size: .9rem; }
+.admin-settings .settings-note { color: var(--muted); font-size: .78rem; line-height: 1.6; margin: 5px 0 0; overflow-wrap: anywhere; }
+.admin-settings .settings-optional { color: var(--muted); font-weight: 400; }
+.admin-settings .settings-store { max-width: 920px; }
+.admin-settings .settings-security { max-width: 640px; }
+.admin-settings .settings-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.admin-settings .settings-wide { grid-column: 1 / -1; }
+.admin-settings .settings-fields label { min-width: 0; }
+.admin-settings .stacked-form { gap: 14px; }
+.admin-settings .stacked-form label { font-size: .8rem; }
+.admin-settings .stacked-form input, .admin-settings .stacked-form select, .admin-settings .stacked-form textarea { width: 100%; min-width: 0; border-radius: 6px; padding: 9px 10px; font-size: .85rem; }
+.admin-settings .stacked-form textarea { resize: vertical; }
+.admin-settings .stacked-form input:focus-visible, .admin-settings .stacked-form select:focus-visible, .admin-settings .stacked-form textarea:focus-visible { outline: 2px solid #826247; outline-offset: 1px; }
+.admin-settings .form-actions { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 8px; }
+.admin-settings .primary-button, .admin-settings .small-button { min-height: 36px; padding: 8px 13px; border-radius: 6px; font-size: .78rem; line-height: 1.4; box-shadow: none; transform: none; }
+.admin-settings .primary-button:focus-visible, .admin-settings .small-button:focus-visible { outline: 2px solid #826247; outline-offset: 2px; }
+.admin-settings .settings-divider { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 6px; }
+.admin-settings .settings-users-grid { display: grid; grid-template-columns: minmax(300px, .85fr) minmax(0, 1.6fr); gap: 20px; align-items: start; }
+.admin-settings .settings-users-grid--list-only { grid-template-columns: minmax(0, 1fr); }
+.admin-settings .settings-users-header { align-items: center; }
+.admin-settings .settings-users-header-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px; }
+.admin-settings .settings-users-header-actions .settings-note { margin: 0; white-space: nowrap; }
+.admin-settings .settings-add-user { min-height: 36px; padding: 8px 13px; border-radius: 6px; color: #fff; background: var(--primary-dark, #5e3d2b); border-color: var(--primary-dark, #5e3d2b); font-size: .78rem; box-shadow: none; }
+.admin-settings .settings-add-user:hover { background: #765238; border-color: #765238; transform: none; }
+.admin-settings .settings-user-dialog { width: min(520px, calc(100vw - 32px)); max-width: none; max-height: min(90vh, 820px); overflow: auto; padding: 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface, #fff); color: var(--text, #292521); box-shadow: 0 24px 70px rgb(35 24 16 / 28%); }
+.admin-settings .settings-user-dialog::backdrop { background: rgb(31 24 20 / 54%); backdrop-filter: blur(2px); }
+.admin-settings .settings-user-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.admin-settings .settings-user-dialog-header h2 { margin: 0; font-size: 1.1rem; }
+.admin-settings .settings-user-dialog-close { display: grid; place-items: center; flex: 0 0 34px; width: 34px; height: 34px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--primary-dark); font-size: 1.35rem; cursor: pointer; }
+.admin-settings .settings-user-dialog-close:hover { background: var(--surface-soft, #f0f0f0); }
+.admin-settings .settings-user-create-form { gap: 12px; }
+.admin-settings .settings-user-dialog :is(button, input, select):focus-visible { outline: 2px solid #826247; outline-offset: 2px; }
+.admin-settings .settings-user-dialog .form-actions { justify-content: flex-end; }
+.admin-settings .settings-user-actions { display: flex; gap: 8px; }
+.admin-settings .settings-user-reset { margin: 22px 0 16px; }
+.admin-settings .settings-user-dialog [hidden] { display: none !important; }
+.admin-settings .settings-panel > .settings-divider { margin: 22px 0 16px; }
+.admin-settings .table-shell { overflow-x: auto; }
+.admin-settings .settings-user-list table { min-width: 590px; }
+.admin-settings .data-table td { font-size: .8rem; vertical-align: top; }
+.admin-settings .data-table th { font-size: .73rem; }
+.admin-settings .settings-account { margin: 0 0 20px; padding: 12px 14px; background: var(--surface-soft, #f0f0f0); border: 1px solid var(--line); border-radius: 6px; font-size: .8rem; }
+.admin-settings .settings-account > div { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 10px; margin: 5px 0; }
+.admin-settings .settings-account dt { color: var(--muted); }
+.admin-settings .settings-account dd { margin: 0; overflow-wrap: anywhere; }
+.admin-settings .settings-roles { margin-top: 20px; }
+.admin-settings .settings-role-create { display: grid; gap: 8px; max-width: 520px; }
+.admin-settings .settings-role-create > label { color: var(--primary-dark); font-size: .8rem; font-weight: 600; }
+.admin-settings .settings-role-create-row { display: flex; gap: 10px; align-items: stretch; }
+.admin-settings .settings-role-create-row input { flex: 1 1 auto; min-width: 0; min-height: 40px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--text, #292521); font: inherit; font-size: .875rem; }
+.admin-settings .settings-role-create-row input:focus-visible { outline: 2px solid #826247; outline-offset: 1px; }
+.admin-settings .settings-role-create-row button { min-height: 40px; padding-inline: 16px; background: var(--primary-dark, #5e3d2b); border-color: var(--primary-dark, #5e3d2b); color: #fff; white-space: nowrap; }
+.admin-settings .settings-role-create-row button:hover { background: #765238; border-color: #765238; }
+.admin-settings .settings-role-list { margin-top: 18px; }
+.admin-settings .settings-permissions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 14px; margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 6px; }
+.admin-settings .settings-permissions legend { padding: 0 5px; color: var(--muted); font-size: .78rem; }
+.admin-settings .settings-permissions .settings-check { margin: 0; }
+.admin-settings .inline-form { display: inline-flex; margin-left: 4px; }
+@media (max-width: 560px) { .admin-settings .settings-permissions { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1200px) { .admin-settings .settings-users-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .admin-settings .settings-fields { grid-template-columns: minmax(0, 1fr); } .admin-settings .settings-panel { padding: 16px; } .admin-settings .settings-account > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } .admin-settings .settings-user-dialog { padding: 18px; } .admin-settings .settings-users-header { align-items: flex-start; flex-direction: column; } .admin-settings .settings-users-header-actions { width: 100%; justify-content: space-between; } }
+
+/* Separate personal profile from store-wide settings. */
+.admin-settings .settings-profile { max-width: 920px; margin-bottom: 20px; }
+.admin-settings .settings-profile-overview { display: flex; gap: 18px; align-items: center; min-width: 0; }
+.admin-settings .settings-profile-overview > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+.admin-settings .settings-profile-picture, .admin-settings .settings-profile-placeholder { flex: 0 0 88px; width: 88px; height: 88px; border-radius: 8px; border: 1px solid var(--line); object-fit: cover; background: var(--bg); }
+.admin-settings .settings-profile-placeholder { display: grid; place-items: center; }
+.admin-settings .settings-profile-placeholder svg { width: 48px; fill: none; stroke: var(--secondary); stroke-width: 2; }
+.admin-settings .settings-role { color: var(--primary-dark); background: var(--bg); border: 1px solid var(--line); padding: 3px 8px; border-radius: 4px; font-size: .72rem; }
+.admin-settings .settings-check { display: flex; align-items: center; gap: 8px; }
+.admin-settings .settings-check input { width: 16px; height: 16px; margin: 0; padding: 0; }
+.admin-settings input[type="file"] { background: var(--bg); font-size: .76rem; }
+.admin-settings input[type="file"]::file-selector-button { margin-right: 10px; padding: 5px 9px; background: white; color: var(--primary-dark); border: 1px solid var(--line); border-radius: 4px; cursor: pointer; font: inherit; }
+@media (max-width: 420px) { .admin-settings .settings-profile-overview { gap: 12px; align-items: flex-start; } .admin-settings .settings-profile-picture, .admin-settings .settings-profile-placeholder { flex-basis: 64px; width: 64px; height: 64px; } }
+
+/* Merchant configuration only; QR remains proportional on narrow screens. */
+.admin-settings .settings-gcash-status { margin: 12px 0; color: var(--primary-dark); font-size: .85rem; }
+.admin-settings .settings-gcash-preview img { display: block; width: 240px; max-width: 100%; height: auto; object-fit: contain; margin-bottom: 12px; }

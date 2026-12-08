@@ -1,0 +1,457 @@
+{
+    "format": 1,
+    "engine": "MariaDB 10.4.x (legacy) / MariaDB 11.4.x >= 11.4.13",
+    "verified_versions": [
+        "10.4.32",
+        "11.4.13"
+    ],
+    "registry_sql": "CREATE TABLE `schema_migrations` (\n  `migration_id` varchar(190) NOT NULL,\n  `applied_at` timestamp NOT NULL DEFAULT current_timestamp(),\n  PRIMARY KEY (`migration_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+    "registry_sha256": "d77354e8cbb58241558e0e7b17418017d490ccc0447dbdeb830bf8ac0543bbb9",
+    "migrations": {
+        "001_create_users_table": {
+            "file": "001_create_users_table.sql",
+            "sha256": "10f3137089025f3aceb2619aa5d81012ad55ed3d4508a6cd9d28720f2ca27dc0"
+        },
+        "002_phase2_products_inventory": {
+            "file": "002_phase2_products_inventory.sql",
+            "sha256": "163e9d145b025444b73736b6a5a2da61632961d07ccd665b2f119e8c3ee3a5c1"
+        },
+        "003_inventory_deductions": {
+            "file": "003_inventory_deductions.sql",
+            "sha256": "c27ede5135c8995f29fd29dc5b4afc2165798b6c1647017158abc28a48bc4237"
+        },
+        "004_cashier_pending_orders": {
+            "file": "004_cashier_pending_orders.sql",
+            "sha256": "edea0c7ecb15ff6bd8586071d3c0bb7af09014c5c4edce0b5ea7f0c55cdcf334"
+        },
+        "005_phase4a_payments": {
+            "file": "005_phase4a_payments.sql",
+            "sha256": "a8401022a217bf898dac85a8fd63d94d4e5e6c099cb95c6ac8d11eec18602f11"
+        },
+        "006_phase4a_payment_state_hardening": {
+            "file": "006_phase4a_payment_state_hardening.sql",
+            "sha256": "3f64237bb7eb93d9c9a34ef2d925fe9e4347da51d5d5ed34deea9c20dd057ffb"
+        },
+        "007_cash_checkout_tax": {
+            "file": "007_cash_checkout_tax.sql",
+            "sha256": "ede93bdc271dd28cb50c26bf9cfd3b7727571bfe73270602707d3894320de895"
+        },
+        "008_ingredient_costing": {
+            "file": "008_ingredient_costing.sql",
+            "sha256": "5b0616dd80b4a11a782186299f0965bdc4d23c7367a0a1c6ba0e382b66f7baa5"
+        },
+        "009_configurable_tax": {
+            "file": "009_configurable_tax.sql",
+            "sha256": "5d2995023639cfbbaf79178146f6d855d0001cb6d7a3722cfda20bd034139da5"
+        },
+        "010_auth_session_version": {
+            "file": "010_auth_session_version.sql",
+            "sha256": "26ab76ba8adc758c95e47039a07a85c5742c09ad6cf1da5886b3f36ccc0c2a4c"
+        },
+        "011_paid_order_archive": {
+            "file": "011_paid_order_archive.sql",
+            "sha256": "c9cba72d323b37941de1e4daf8526cf3f10adfab685b6c337b76ee3a95ce981d"
+        },
+        "012_inventory_restock_requests": {
+            "file": "012_inventory_restock_requests.sql",
+            "sha256": "bd943e193460aff7c554699a55645d72e7ccb19e4b438ffff09198b08ba962b6"
+        },
+        "013_bounded_order_lists": {
+            "file": "013_bounded_order_lists.sql",
+            "sha256": "afb19577ab9cdb75e188931c8d033eb09551851e670912f07c15b953805b915d"
+        },
+        "014_password_reset": {
+            "file": "014_password_reset.sql",
+            "sha256": "cd0f92178feb7721b0c03df34a07223d8e6a5ca7b878ac48381458cb2b25b15e"
+        },
+        "015_password_reset_security": {
+            "file": "015_password_reset_security.sql",
+            "sha256": "50beed44dd042d4cfdb963210f5f6c0f13442157016208efcab16da0855767b3"
+        },
+        "016_role_management": {
+            "file": "016_role_management.sql",
+            "sha256": "fbc7c564e68b941ca0b219d4d6b6a2c8dc1d6f7b20170bbac08be8a97e682e70"
+        },
+        "017_user_management_access": {
+            "file": "017_user_management_access.sql",
+            "sha256": "98e4ee03d6ce09f22368665ed787daf8230d2fbf0e1a74e1d344e24328fdbb6f"
+        }
+    },
+    "stages": {
+        "000": {
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "tables": []
+        },
+        "001_create_users_table": {
+            "sha256": "b01865186e5382527c77cb29c6aaf8b93c7f3e11d9a55b3b6d219b8038878cbb",
+            "tables": {
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "002_phase2_products_inventory": {
+            "sha256": "448899980bc33d0e58dc7439146eda9b8001bc1810964ed532e50f0c6e477eaf",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_movements": "626311907945497ed8c701274be8d1a5600c824a82c71663d005e4126a929b8f",
+                "ingredients": "2e8c859715ca6f2897f0db1082ae18db532dc668ddd4ac1a9b53fc9349dbe09f",
+                "product_variants": "b2360b3e77f95284444befad0cff86bc70ee279b25c74b7f55641bd26bb96604",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "003_inventory_deductions": {
+            "sha256": "212ffceecfb859131bf36a4f02dcc4439bd17ec6372c1afa13e154fbb8b76cef",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_movements": "6a52eb3dc6d3d2231a5cbc0d3ea42dd695c6b4a7881bf79100f765fb9edac9b0",
+                "ingredients": "2e8c859715ca6f2897f0db1082ae18db532dc668ddd4ac1a9b53fc9349dbe09f",
+                "inventory_deduction_claims": "584f933b0ed5bcc2519491a9a00c34ae69f1fe9e97eb763dd317df5379a487a4",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "004_cashier_pending_orders": {
+            "sha256": "b95ee2fcb3c017ec669b9d8656c9e314d126ec0b8abf5743519a929083552d7b",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "79cf8df16d357116cdb1769afe058244b41dd6dc31cf584641b931dbe81cf8d1",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_movements": "6a52eb3dc6d3d2231a5cbc0d3ea42dd695c6b4a7881bf79100f765fb9edac9b0",
+                "ingredients": "2e8c859715ca6f2897f0db1082ae18db532dc668ddd4ac1a9b53fc9349dbe09f",
+                "inventory_deduction_claims": "584f933b0ed5bcc2519491a9a00c34ae69f1fe9e97eb763dd317df5379a487a4",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "005_phase4a_payments": {
+            "sha256": "45443c554f59d7d32e0f10c3451a87517683394e3722a1a038f6ab34e7bbc3b5",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "cb527118c50be9456f8f0875610bc7b6871e18ec9e7056927593874a5297e6e2",
+                "cashier_payments": "18c4759f8aa08ea4e38b5491cb4d5e53f39d5f5a372abaf6706ef5cdbab96a78",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_movements": "6a52eb3dc6d3d2231a5cbc0d3ea42dd695c6b4a7881bf79100f765fb9edac9b0",
+                "ingredients": "2e8c859715ca6f2897f0db1082ae18db532dc668ddd4ac1a9b53fc9349dbe09f",
+                "inventory_deduction_claims": "584f933b0ed5bcc2519491a9a00c34ae69f1fe9e97eb763dd317df5379a487a4",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "006_phase4a_payment_state_hardening": {
+            "sha256": "37e22a3ea88e7611885024eb90ffe0feddae97a37d1595d51c7621d30b5994b7",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "cb527118c50be9456f8f0875610bc7b6871e18ec9e7056927593874a5297e6e2",
+                "cashier_payments": "accf4fff69ddf35a59cd140c1f3e182464e5b070e432f937412a7e411f5f48d7",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_movements": "6a52eb3dc6d3d2231a5cbc0d3ea42dd695c6b4a7881bf79100f765fb9edac9b0",
+                "ingredients": "2e8c859715ca6f2897f0db1082ae18db532dc668ddd4ac1a9b53fc9349dbe09f",
+                "inventory_deduction_claims": "584f933b0ed5bcc2519491a9a00c34ae69f1fe9e97eb763dd317df5379a487a4",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "007_cash_checkout_tax": {
+            "sha256": "fb50578d327e615f0639e351a94278a8b1b979d7b5a702f95c039ce24f52d84d",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "a937b66a25a483546e4faae28d6debe2765fe256c96441995231c0036e169bfb",
+                "cashier_payments": "accf4fff69ddf35a59cd140c1f3e182464e5b070e432f937412a7e411f5f48d7",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_movements": "6a52eb3dc6d3d2231a5cbc0d3ea42dd695c6b4a7881bf79100f765fb9edac9b0",
+                "ingredients": "2e8c859715ca6f2897f0db1082ae18db532dc668ddd4ac1a9b53fc9349dbe09f",
+                "inventory_deduction_claims": "584f933b0ed5bcc2519491a9a00c34ae69f1fe9e97eb763dd317df5379a487a4",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "008_ingredient_costing": {
+            "sha256": "089d06a04016d37b301c2f8a8d2d3939a875801da8f2ae4883ecdf91f5218a5b",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "a937b66a25a483546e4faae28d6debe2765fe256c96441995231c0036e169bfb",
+                "cashier_payments": "accf4fff69ddf35a59cd140c1f3e182464e5b070e432f937412a7e411f5f48d7",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "009_configurable_tax": {
+            "sha256": "ffec293d3aaacce8302d663f2fe82eb5d769f6f4791bea83a6a1e83679082a31",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "42b1f9896e48d40a44be3b66d270d23aef512d5773708eb653c6f3e6e264ca43",
+                "cashier_payments": "accf4fff69ddf35a59cd140c1f3e182464e5b070e432f937412a7e411f5f48d7",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "b9a07dd296adf7a2d923739742938b92687b70bed67e55fcb9e570c98155fa82"
+            }
+        },
+        "010_auth_session_version": {
+            "sha256": "235815d7b001b473776f0f2a6664dc6248edba629bd9ffbac502546fbc9625aa",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "42b1f9896e48d40a44be3b66d270d23aef512d5773708eb653c6f3e6e264ca43",
+                "cashier_payments": "accf4fff69ddf35a59cd140c1f3e182464e5b070e432f937412a7e411f5f48d7",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "c8bb57a3691907fa02d03ab835c8d09f60062c9c9ac9988e625234881e41ff09"
+            }
+        },
+        "011_paid_order_archive": {
+            "sha256": "13a9705c06134f4460cf1bbf94ca8a9e6b230efdfcf5529ac6e270155bd7d17b",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "6de24a4872c24effc1f827d7ea7e00b50ce5bfc230f2f97bf02bf119a198f8f3",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "c8bb57a3691907fa02d03ab835c8d09f60062c9c9ac9988e625234881e41ff09"
+            }
+        },
+        "012_inventory_restock_requests": {
+            "sha256": "cfc1dd5198e1bd174ce11b1b508b2f6248d987e61f76c80690fc140893de36ad",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "6de24a4872c24effc1f827d7ea7e00b50ce5bfc230f2f97bf02bf119a198f8f3",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "inventory_restock_requests": "a1d05c7e217b1052101d4aa6b4710e415b28b7a33e81e3a63951ebfc40739a8b",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "c8bb57a3691907fa02d03ab835c8d09f60062c9c9ac9988e625234881e41ff09"
+            }
+        },
+        "013_bounded_order_lists": {
+            "sha256": "c509d4e07f606eec07c3bb581a5902d369e42ee2cdbe04d7131c4b81c02597aa",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "da03ecc9bc9387f3e15fc7f2ff0b997341f5d93f06b07273f69ec01a9d8b15b2",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "inventory_restock_requests": "a1d05c7e217b1052101d4aa6b4710e415b28b7a33e81e3a63951ebfc40739a8b",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "c8bb57a3691907fa02d03ab835c8d09f60062c9c9ac9988e625234881e41ff09"
+            }
+        },
+        "014_password_reset": {
+            "sha256": "a9daf1efaf1bee17274af00c9b460467ae08b628680eb0157f013f8ac68fb16b",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "da03ecc9bc9387f3e15fc7f2ff0b997341f5d93f06b07273f69ec01a9d8b15b2",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "inventory_restock_requests": "a1d05c7e217b1052101d4aa6b4710e415b28b7a33e81e3a63951ebfc40739a8b",
+                "password_reset_otps": "272ffd0bde9550b6c916ba84a2846e79440fc267599e743572fb0c01af495e02",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "4be11afa5bd0b49732fc8fdc3fedbd2e6574e50ee34f69ec3a8af39e58f10cdc"
+            }
+        },
+        "015_password_reset_security": {
+            "sha256": "744088a7e141470f5ba1df6761e063fb9663aca30457dab9bb17a5fcc7d66a0d",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "da03ecc9bc9387f3e15fc7f2ff0b997341f5d93f06b07273f69ec01a9d8b15b2",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "inventory_restock_requests": "a1d05c7e217b1052101d4aa6b4710e415b28b7a33e81e3a63951ebfc40739a8b",
+                "password_reset_otps": "8f915dafc3da6786ff383cf04288716a9d002040cbdb4dd808983e89458edd3d",
+                "password_reset_rate_limits": "a2d78a07b45c10ed347675501d7dfb19942afbb93de72279c82da88727bcd8a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "users": "dc515c344521c9c089f25fba8002c6571ee600d24dcf3e8c0a76dc5a6f73f35a"
+            }
+        },
+        "016_role_management": {
+            "sha256": "f5b5eb07429885354a2db6ac34cb7c7c83a24856b2839f4f485a64238709cdd0",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "da03ecc9bc9387f3e15fc7f2ff0b997341f5d93f06b07273f69ec01a9d8b15b2",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "inventory_restock_requests": "a1d05c7e217b1052101d4aa6b4710e415b28b7a33e81e3a63951ebfc40739a8b",
+                "password_reset_otps": "8f915dafc3da6786ff383cf04288716a9d002040cbdb4dd808983e89458edd3d",
+                "password_reset_rate_limits": "a2d78a07b45c10ed347675501d7dfb19942afbb93de72279c82da88727bcd8a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "roles": "99f33e1a0d5e8f469a9f56168eeb219d3df1cd335aa4f637c7d57284bfc26cb4",
+                "users": "dc515c344521c9c089f25fba8002c6571ee600d24dcf3e8c0a76dc5a6f73f35a"
+            }
+        },
+        "017_user_management_access": {
+            "sha256": "ce25e3b8162048e1bda3a85313f2a00423ba213cf126ce690c14f5b253a4ccf6",
+            "tables": {
+                "addon_categories": "feadfb05fc22b9cb1311d1dd15016afe74c6b25f986bdb32cf6bd6309bfda297",
+                "addon_ingredients": "05b7e58600e542b5d092411c22dcfe01e926ab1f24085236c1ed6aa3ea39b846",
+                "addon_products": "ea9fcf1695835f2fd983b4669182002d973854b74a6584443acce34920ce20f7",
+                "addons": "ba5a66a07690959ec9f4ea4284e1abc546a0b0f65415b8e00df96a21345f2781",
+                "cashier_order_item_addons": "587c064bafb30489e21955c51e0b73ceb68ba99b7368c1d5b6775cfcb9f3165a",
+                "cashier_order_items": "4dc3de3ecf0c96171c6f00af9af296481cce5856e2240c22886216bffa106928",
+                "cashier_order_requests": "7d03a4f080b6530f1745ac52cbce7a0695acef68e4fdcda1abe7335995deb98e",
+                "cashier_orders": "da03ecc9bc9387f3e15fc7f2ff0b997341f5d93f06b07273f69ec01a9d8b15b2",
+                "cashier_payments": "847cfe4ad2aa391df52aeba0355560832bb0dc0acd65ac9a6d96429b4e892f48",
+                "categories": "a8224cfdfad4d67d4a06f85389a82efdc22138601efe2b8606df73da06d52476",
+                "ingredient_cost_adjustments": "aa8a0342d908706b53424de0f501c566d3d556cc2030ebdc5cfceaf98490a7c2",
+                "ingredient_movements": "23b15d4a0403670a263502f8e3ae7d96c29e7ef2472126fd114c456a1b6a2795",
+                "ingredients": "8413bb28ae869211b7133b1c1167c4a42efd078d83fbcc11c2a232fa5f282bfa",
+                "inventory_deduction_claims": "115290ec17265d4b23bf5197bb9c09cd4d34b1bcb0d1d4cc3caefd04899764a1",
+                "inventory_restock_requests": "a1d05c7e217b1052101d4aa6b4710e415b28b7a33e81e3a63951ebfc40739a8b",
+                "password_reset_otps": "8f915dafc3da6786ff383cf04288716a9d002040cbdb4dd808983e89458edd3d",
+                "password_reset_rate_limits": "a2d78a07b45c10ed347675501d7dfb19942afbb93de72279c82da88727bcd8a1",
+                "product_variants": "09082992fb4f153e6c047c8a2669211096bb7bf9dbdeb7c0c8addb86662a27b7",
+                "products": "c16ad4c963b1d08b9e812eb73aacef28b94c3b2518aa2dd39cf470e1ed864f2d",
+                "recipes": "d2ea9d3af4be2f6490c9c3cef7b22adc45ea10c4be5ffc59ea58738fa270cf11",
+                "roles": "ffa0e2aa979f23f5dd24996b0f8ce5e3c4b119203a743e46dbd75430c2f49a6a",
+                "users": "a3b0b9d45b812b4d99d6309eb9872656ce7bffca4205aa19c57b7d1c01b0cdfb"
+            }
+        }
+    }
+}

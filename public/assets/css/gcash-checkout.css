@@ -1,0 +1,121 @@
+.gcash-payment-body { color: #25282d; background: #f3f4f6; }
+.cashier-body.cashier-checkout.gcash-payment-body .gcash-checkout-layout {
+    width: 100%;
+    max-width: 760px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 32px auto 40px;
+    padding: 0 24px;
+}
+.gcash-payment-body .gcash-payment { min-width: 0; }
+.gcash-payment-body .gcash-payment-facts { display: grid; gap: 14px; margin: 22px 0 16px; }
+.gcash-payment-body .gcash-payment-facts > div { display: grid; gap: 5px; min-width: 0; }
+.gcash-payment-body .gcash-payment-facts dt { color: #656970; font-size: .8rem; }
+.gcash-payment-body .gcash-payment-facts dd { margin: 0; font-size: .94rem; font-weight: 600; overflow-wrap: anywhere; }
+.gcash-payment-body .gcash-order-summary { padding: 14px 0; border-top: 1px solid #e1e3e6; border-bottom: 1px solid #e1e3e6; }
+.cashier-body.cashier-checkout .gcash-order-summary > h2 { margin: 0 0 4px; font-size: .875rem; font-weight: 600; line-height: 1.4; }
+.gcash-payment-body .gcash-order-summary .payment-lines { margin: 0; }
+.gcash-payment-body .gcash-order-summary .payment-line { gap: 12px; padding: 10px 0; }
+.gcash-payment-body .gcash-order-summary .payment-line:last-child { padding-bottom: 0; border-bottom: 0; }
+.gcash-payment-body .gcash-order-summary .payment-line-copy strong { font-size: .875rem; }
+.gcash-payment-body .gcash-order-summary .payment-line-amount { font-size: .875rem; }
+.gcash-payment-body .gcash-amount { padding: 16px; border: 1px solid #e1e3e6; border-radius: 8px; background: #f7f7f8; }
+.gcash-payment-body .gcash-payment-facts .gcash-amount dd { color: #25282d; font-size: clamp(26px, 3vw, 32px); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.gcash-payment-body [data-gcash-review-warning][hidden], .gcash-payment-body [data-physical-qr-instruction][hidden] { display: none !important; }
+.gcash-payment-body .gcash-counter-instruction { padding: 16px; border: 1px solid #e1e3e6; border-radius: 8px; background: #f7f7f8; font-size: .875rem; line-height: 1.6; }
+.gcash-payment-body .gcash-counter-instruction > p { margin: 0 0 10px; }
+.gcash-payment-body .gcash-counter-instruction > p:last-child { margin-bottom: 0; }
+.gcash-payment-body .gcash-recipient-label { overflow-wrap: anywhere; }
+.gcash-payment-body .gcash-review-warning { margin: 16px 0; padding: 16px; border: 1px solid #dfc99f; border-left: 3px solid #aa7430; border-radius: 7px; background: #faf5eb; color: #5d431e; font-size: .85rem; line-height: 1.6; }
+.gcash-payment-body .gcash-scan-instruction { font-size: .9rem; line-height: 1.6; }
+.gcash-payment-body .gcash-verification { border-top: 1px solid #e1e3e6; margin-top: 24px; padding-top: 22px; }
+.gcash-payment-body h3 { margin: 0 0 12px; font-size: 1rem; line-height: 1.4; }
+.gcash-payment-body .gcash-verification > p { font-size: .85rem; line-height: 1.6; }
+.gcash-payment-body .gcash-verification-checks { display: grid; gap: 9px; padding-left: 20px; margin: 16px 0 22px; font-size: .84rem; line-height: 1.55; }
+.gcash-payment-body .gcash-verification-checks li { padding-left: 3px; overflow-wrap: anywhere; }
+.gcash-payment-body .gcash-verification-checks li::marker { color: #8b5e3c; }
+.gcash-payment-body .gcash-confirm-form { display: grid; gap: 10px; margin: 18px 0; }
+.gcash-payment-body .gcash-confirm-form > label:first-of-type { font-size: .87rem; font-weight: 600; }
+.gcash-payment-body .gcash-confirm-form > input { width: 100%; min-width: 0; min-height: 44px; padding: 10px 12px; border: 1px solid #b9bdc3; border-radius: 6px; background: #fff; color: #25282d; font: inherit; }
+.gcash-payment-body .gcash-confirm-form .payment-muted { margin: 0; }
+.gcash-payment-body .gcash-verified { display: flex; align-items: flex-start; gap: 10px; margin-block: 8px; font-size: .84rem; line-height: 1.6; }
+.gcash-payment-body .gcash-verified input { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 3px; accent-color: #8b5e3c; }
+.gcash-payment-body .gcash-confirm-form :is(input, button):focus-visible { outline: 2px solid #895b38; outline-offset: 3px; }
+.gcash-payment-body .payment-button { min-width: 0; border-radius: 7px; font-size: .875rem; line-height: 1.5; white-space: normal; text-align: center; }
+.gcash-payment-body .payment-button:hover:not(:disabled) { background: #70472b; border-color: #70472b; }
+.gcash-payment-body .gcash-reconciliation, .gcash-payment-body .gcash-price-change { margin: 16px 0; padding: 16px; border: 1px solid #dfc99f; border-left: 3px solid #aa7430; border-radius: 7px; background: #faf5eb; color: #5d431e; font-size: .85rem; line-height: 1.6; overflow-wrap: anywhere; }
+.gcash-payment-body .gcash-reconciliation > strong { display: block; }
+.gcash-payment-body .gcash-reconciliation p { margin: 7px 0 0; }
+.gcash-payment-body .gcash-reconciliation .payment-link { color: #65401f; }
+.gcash-payment-body .gcash-price-change dl { display: grid; gap: 10px; }
+.gcash-payment-body .gcash-price-change dt { font-size: .8rem; }
+.gcash-payment-body .gcash-price-change dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.gcash-payment-body .gcash-reconciliation-note { color: #665a46; border-top: 1px solid #e1e3e6; padding-top: 14px; font-size: .8rem; line-height: 1.6; }
+.gcash-payment-body .gcash-order-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 20px; padding-top: 16px; border-top: 1px solid #e1e3e6; }
+.gcash-payment-body .gcash-order-status { display: inline-flex; align-items: center; min-height: 28px; padding: 4px 9px; border: 1px solid #e2d4b8; border-radius: 5px; background: #f7f1e6; color: #775b2b; font-size: .75rem; font-weight: 600; line-height: 1.4; }
+.cashier-body.cashier-checkout .gcash-order-actions .gcash-edit-order { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 14px; border: 1px solid #b9bdc3; border-radius: 6px; background: #fff; color: #70472b; font-size: .8125rem; font-weight: 600; line-height: 1.4; text-decoration: none; }
+.cashier-body.cashier-checkout .gcash-order-actions .gcash-edit-order:hover { border-color: #8b5e3c; background: #f7f7f8; }
+.gcash-payment-body .gcash-state-layout { width: min(100%, 680px); padding: 0 24px; margin: 48px auto; }
+.gcash-payment-body .gcash-state-card h1 { font-size: clamp(24px, 4vw, 30px); overflow-wrap: anywhere; }
+.gcash-payment-body .gcash-state-actions { display: grid; gap: 12px; margin-top: 24px; }
+.gcash-payment-body .gcash-state-actions .payment-link { text-align: center; }
+.gcash-payment-body .gcash-button-secondary { color: #8b5e3c; background: #fff; }
+.gcash-payment-body .gcash-button-secondary:hover { color: #fff; }
+.gcash-payment-body.gcash-modal-embedded { margin: 0; background: #fff; }
+.gcash-modal-embedded .payment-topbar { display: none; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-checkout-layout,
+.gcash-modal-embedded .gcash-state-layout { width: 100%; max-width: none; margin: 0; padding: 0; }
+.gcash-modal-embedded .payment-card { border: 0; border-radius: 0; box-shadow: none; }
+@media (max-width: 760px) {
+    .cashier-body.cashier-checkout.gcash-payment-body .gcash-checkout-layout { margin: 24px auto 32px; padding: 0 16px; }
+    .gcash-payment-body .gcash-state-layout { margin: 24px auto; padding: 0 16px; }
+    .gcash-payment-body .gcash-verification { margin-top: 20px; padding-top: 18px; }
+}
+
+/* POS presentation only: keep the standalone review and its security hooks intact. */
+.gcash-payment-body :is(.gcash-breakdown, .gcash-method-label) { display: none; }
+.cashier-body.cashier-checkout.gcash-modal-embedded { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #25282d; background: #fff; }
+.cashier-body.cashier-checkout.gcash-modal-embedded :is(input, button, output) { font-family: inherit; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-checkout-layout { width: 100%; max-width: none; margin: 0; padding: 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-payment { padding: 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-payment > :is(.payment-eyebrow, h1, .gcash-order-reference, .gcash-order-actions) { display: none; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-payment > :is(.gcash-price-change, .payment-error, .gcash-reconciliation, .payment-link) { margin: 16px 26px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-modal-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+.cashier-body.cashier-checkout.gcash-modal-embedded :is(.gcash-modal-summary, .gcash-modal-verification) { min-width: 0; padding: 26px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-modal-summary { background: #fafafa; border-right: 1px solid #e1e3e6; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-order-summary { padding: 0; border: 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-order-summary h2 { margin: 0 0 18px; font-size: 14px; font-weight: 700; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-lines { margin: 0 0 20px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-line { gap: 14px; padding: 12px 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-line:first-child { padding-top: 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-line:last-child { padding-bottom: 12px; border-bottom: 1px solid #e1e3e6; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-line-copy strong { font-size: 14px; font-weight: 700; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-line-copy span { color: #656970; font-size: 12px; line-height: 1.6; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-line-amount { font-size: 14px; white-space: nowrap; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-breakdown { display: grid; gap: 12px; margin: 20px 0 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-breakdown > div { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-breakdown dt { color: #656970; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-breakdown dd { margin: 0; font-weight: 600; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-modal-summary > .gcash-payment-facts { margin: 18px 0 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-amount { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; padding: 16px 0 0; border: 0; border-top: 1px dashed #d5d7da; border-radius: 0; background: transparent; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-amount dt { color: #25282d; font-size: 16px; font-weight: 600; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-amount dd { color: #895b38; font-size: 24px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-method-label { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 18px; padding: 12px 14px; border: 1px solid #e5ded7; border-radius: 9px; background: #f3efec; color: #70472b; font-size: 12px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-counter-instruction { padding: 0; border: 0; border-radius: 0; background: transparent; font-size: 12px; line-height: 1.6; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .payment-muted { color: #656970; font-size: 11px; line-height: 1.7; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-verification { margin-top: 16px; padding-top: 16px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-verification h3 { margin: 0 0 8px; font-size: 13px; font-weight: 700; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-verification > p { margin: 0 0 8px; font-size: 11px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-verification-checks { gap: 5px; margin: 8px 0 16px; font-size: 11px; line-height: 1.5; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-confirm-form { gap: 9px; margin: 16px 0 0; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-confirm-form > label:first-of-type { margin: 0; font-size: 12px; font-weight: 700; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-confirm-form > input { min-height: 50px; border-color: #bfc2c6; border-radius: 9px; font-size: 16px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-verified { margin: 4px 0; font-size: 11px; line-height: 1.6; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-verified input { margin-top: 2px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-confirm-form .payment-button { min-height: 47px; font-size: 13px; }
+.cashier-body.cashier-checkout.gcash-modal-embedded .gcash-reconciliation-note { margin-bottom: 0; padding-top: 12px; font-size: 11px; line-height: 1.6; }
+@media (max-width: 760px) {
+    .cashier-body.cashier-checkout.gcash-modal-embedded .gcash-modal-columns { grid-template-columns: minmax(0, 1fr); }
+    .cashier-body.cashier-checkout.gcash-modal-embedded :is(.gcash-modal-summary, .gcash-modal-verification) { padding: 21px; }
+    .cashier-body.cashier-checkout.gcash-modal-embedded .gcash-modal-summary { border-right: 0; border-bottom: 1px solid #e1e3e6; }
+}

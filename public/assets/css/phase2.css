@@ -1,0 +1,740 @@
+.management-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.65fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.management-form,
+.management-list {
+    margin-top: 0;
+}
+
+.stacked-form {
+    display: grid;
+    gap: 14px;
+}
+
+.stacked-form label,
+.inline-form label {
+    display: grid;
+    gap: 6px;
+    color: var(--primary-dark);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.stacked-form input,
+.stacked-form select,
+.stacked-form textarea,
+.inline-form input,
+.inline-form select,
+.data-table input,
+.data-table select {
+    width: 100%;
+    min-width: 90px;
+    padding: 9px 10px;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+
+.stacked-form input[readonly] {
+    background: var(--hover);
+    color: var(--muted);
+}
+
+.stacked-form textarea {
+    resize: vertical;
+}
+
+.form-actions,
+.action-cell,
+.inline-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.action-cell form,
+.data-table form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.search-form {
+    flex-wrap: nowrap;
+}
+
+.search-form input {
+    min-width: 170px;
+}
+
+.primary-button,
+.small-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 8px 13px;
+    border: 1px solid rgba(139, 107, 74, 0.25);
+    border-radius: 9px;
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.small-button {
+    background: #fff;
+    color: var(--primary-dark);
+}
+
+.primary-button:hover,
+.small-button:hover {
+    filter: brightness(0.96);
+}
+
+.status-badge {
+    display: inline-flex;
+    padding: 4px 9px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.status-active {
+    background: var(--success-soft);
+    color: var(--success);
+}
+
+.status-inactive {
+    background: var(--danger-soft);
+    color: var(--danger);
+}
+
+.status-warning {
+    background: var(--warning-soft);
+    color: var(--warning);
+}
+
+.table-subtext,
+.table-detail,
+.muted-copy {
+    display: block;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.table-subtext {
+    max-width: 24rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.table-detail {
+    background: rgba(0, 0, 0, 0.035);
+}
+
+.text-button {
+    margin-top: 4px;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: var(--primary-dark);
+    cursor: pointer;
+    font-size: 0.76rem;
+    text-decoration: underline;
+}
+
+.subform-divider {
+    height: 1px;
+    margin: 22px 0;
+    background: var(--line);
+}
+
+.compact-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin: 10px 0 0;
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.selection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.selection-grid fieldset,
+.addon-form > fieldset {
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.selection-grid legend,
+.addon-form legend {
+    padding: 0 6px;
+    color: var(--primary-dark);
+    font-size: 0.84rem;
+    font-weight: 700;
+}
+
+.check-option {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin: 6px 0;
+    color: var(--text);
+    font-size: 0.84rem;
+}
+
+.check-option input {
+    width: auto;
+}
+
+.variant-create-form {
+    margin-bottom: 16px;
+}
+
+.variant-row-form {
+    flex-wrap: nowrap;
+}
+
+.variant-row-form select,
+.variant-row-form input {
+    max-width: 180px;
+}
+
+.product-thumbnail {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.availability-panel {
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--hover);
+}
+
+.availability-panel h3,
+.section-subheading {
+    margin: 0 0 10px;
+}
+
+.availability-panel p {
+    margin: 7px 0;
+}
+
+.inventory-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.inventory-summary-count {
+    margin: 8px 0;
+    color: var(--primary-dark);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.ingredient-search-form {
+    margin: 18px 0 10px;
+}
+
+.ingredient-search-form label,
+.restock-inline-form label {
+    display: grid;
+    gap: 6px;
+    color: var(--primary-dark);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.ingredient-search-form input,
+.restock-inline-form input,
+.restock-inline-form select {
+    min-height: 38px;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    color: var(--text);
+    background: #fff;
+}
+
+.ingredient-search-form input {
+    width: min(360px, 42vw);
+}
+
+.inventory-table-shell {
+    width: 100%;
+}
+
+.raw-materials-table {
+    min-width: 850px;
+    table-layout: fixed;
+}
+
+.raw-col-name {
+    width: 25%;
+}
+
+.raw-col-quantity {
+    width: 16%;
+}
+
+.raw-col-unit {
+    width: 10%;
+}
+
+.raw-col-minimum {
+    width: 14%;
+}
+
+.raw-col-status {
+    width: 14%;
+}
+
+.raw-col-actions {
+    width: 21%;
+}
+
+.raw-materials-table th,
+.raw-materials-table td {
+    vertical-align: middle;
+}
+
+.ingredient-name {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.inventory-actions {
+    gap: 6px;
+}
+
+.inventory-actions .small-button {
+    min-height: 34px;
+    padding: 6px 9px;
+    white-space: nowrap;
+}
+
+.inventory-actions form {
+    display: inline-flex;
+}
+
+.restock-panel {
+    margin-top: 20px;
+}
+
+.restock-panel h3 {
+    margin: 0 0 14px;
+}
+
+.restock-inline-form {
+    align-items: flex-end;
+}
+
+.restock-inline-form label:first-of-type {
+    flex: 1 1 280px;
+}
+
+.restock-inline-form label {
+    flex: 1 1 160px;
+}
+
+.restock-inline-form input,
+.restock-inline-form select {
+    width: 100%;
+    min-width: 0;
+}
+
+.ingredient-dialog {
+    width: min(520px, calc(100vw - 32px));
+    max-width: none;
+    max-height: min(88vh, 760px);
+    padding: 24px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    color: var(--text);
+    background: var(--card);
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+}
+
+.ingredient-dialog::backdrop {
+    background: rgba(31, 25, 21, 0.55);
+}
+
+.ingredient-dialog-form {
+    gap: 16px;
+}
+
+.ingredient-dialog-form .panel-header {
+    margin-bottom: 4px;
+}
+
+.ingredient-dialog-form .panel-header h2 {
+    margin: 0;
+}
+
+.ingredient-dialog-form label {
+    display: grid;
+    gap: 7px;
+    color: var(--primary-dark);
+    font-size: 0.88rem;
+    font-weight: 650;
+}
+
+.ingredient-dialog-form input,
+.ingredient-dialog-form select {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 11px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    color: var(--text);
+    background: #fff;
+}
+
+.ingredient-dialog-form .form-actions {
+    justify-content: flex-end;
+    margin-top: 6px;
+}
+
+.dialog-close {
+    min-width: 38px;
+    min-height: 38px;
+    padding: 4px;
+    font-size: 1.25rem;
+}
+
+.ingredient-dialog [hidden] {
+    display: none !important;
+}
+
+.current-stock-note {
+    margin: -8px 0 0;
+}
+
+.finished-goods-table {
+    min-width: 860px;
+}
+
+.recipe-dialog {
+    position: fixed;
+    top: 50%;
+    left: max(16px, calc(260px + (100vw - 260px - 780px) / 2));
+    width: min(780px, calc(100vw - 292px));
+    max-width: none;
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    margin: 0;
+    padding: 0;
+    transform: translateY(-50%);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--text);
+    background: var(--card);
+    box-shadow: 0 24px 80px rgba(31, 25, 21, 0.28);
+}
+
+.recipe-dialog::backdrop {
+    background: rgba(31, 25, 21, 0.58);
+}
+
+.recipe-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-dialog-form {
+    display: flex;
+    min-height: 0;
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    flex-direction: column;
+}
+
+.recipe-dialog-header,
+.recipe-dialog-actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    background: var(--card);
+}
+
+.recipe-dialog-header {
+    border-bottom: 1px solid var(--line);
+}
+
+.recipe-dialog-header .eyebrow {
+    margin: 0 0 4px;
+}
+
+.recipe-dialog-header h2 {
+    margin: 0;
+    color: var(--primary-dark);
+    font-size: 1.4rem;
+}
+
+.recipe-dialog-header .muted-copy {
+    margin: 4px 0 0;
+}
+
+.recipe-dialog-close {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 1.25rem;
+}
+
+.recipe-dialog-content {
+    display: flex;
+    min-height: 0;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 14px;
+    overflow-y: auto;
+    padding: 20px 24px;
+    overscroll-behavior: contain;
+}
+
+.recipe-status {
+    align-self: flex-start;
+    margin: 0;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--success-soft);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.recipe-status.status-warning {
+    background: var(--warning-soft);
+}
+
+.recipe-table-shell {
+    flex: 0 0 auto;
+    max-height: 36vh;
+    max-height: 36dvh;
+    overflow: auto;
+}
+
+.recipe-components-table {
+    min-width: 560px;
+}
+
+.recipe-components-table td small {
+    display: block;
+    color: var(--muted);
+}
+
+.recipe-components-table input {
+    width: min(100%, 220px);
+    min-height: 40px;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+
+.recipe-remove-ingredient {
+    color: var(--danger);
+}
+
+.recipe-add-ingredient {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.recipe-add-ingredient label {
+    display: grid;
+    flex: 1 1 auto;
+    gap: 6px;
+    color: var(--primary-dark);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.recipe-add-ingredient select {
+    min-height: 40px;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: #fff;
+}
+
+.recipe-dialog-error {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 9px;
+    color: var(--danger);
+    background: var(--danger-soft);
+}
+
+.recipe-dialog-error[hidden] {
+    display: none !important;
+}
+
+.recipe-dialog-actions {
+    justify-content: flex-end;
+    border-top: 1px solid var(--line);
+}
+
+.recipe-complete-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--primary-dark);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.recipe-complete-option input {
+    width: auto;
+    min-width: 0;
+    margin-top: 2px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 1100px) {
+    .management-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1072px) {
+    .recipe-dialog {
+        left: 276px;
+        width: calc(100vw - 292px);
+    }
+}
+
+@media (max-width: 900px) {
+    .recipe-dialog {
+        left: 16px;
+        width: calc(100vw - 32px);
+    }
+}
+
+@media (max-width: 720px) {
+    .inventory-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .selection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .variant-row-form {
+        flex-wrap: wrap;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .search-form input {
+        min-width: 0;
+    }
+
+    .recipe-dialog {
+        left: 16px;
+        width: calc(100vw - 32px);
+    }
+
+    .panel-header {
+        align-items: flex-start;
+    }
+
+    .ingredient-search-form {
+        align-items: stretch;
+    }
+
+    .ingredient-search-form label {
+        flex: 1 1 100%;
+    }
+
+    .ingredient-search-form input {
+        width: 100%;
+    }
+
+    .restock-inline-form,
+    .restock-inline-form label,
+    .restock-inline-form label:first-of-type {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .ingredient-dialog {
+        padding: 18px;
+    }
+
+    .recipe-dialog-header,
+    .recipe-dialog-content,
+    .recipe-dialog-actions {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .recipe-add-ingredient {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+/* A grid item's intrinsic file/select width must not expand the management column. */
+@media screen and (max-width: 1100px) {
+    .management-grid { grid-template-columns: minmax(0, 1fr); }
+    .management-grid > *, .stacked-form, .stacked-form > *, .inline-form > label { min-width: 0; }
+    .stacked-form :is(input, select, textarea) { min-width: 0; max-width: 100%; }
+}
+@media screen and (max-width: 767px) {
+    .stacked-form label, .inline-form label, .check-option { overflow-wrap: anywhere; }
+    .inline-form:not(.variant-row-form), .search-form { width: 100%; }
+    .inline-form:not(.variant-row-form) > label, .variant-create-form > label { flex: 1 1 100%; min-width: 0; }
+    .search-form { flex-wrap: wrap; }
+    .search-form input { flex: 1 1 160px; min-width: 0; }
+    .stacked-form .form-actions > :is(button, a), .restock-inline-form > button { flex: 1 1 100%; width: 100%; }
+    .ingredient-dialog { max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain; }
+    .ingredient-dialog .panel-header { flex-wrap: nowrap; align-items: flex-start; }
+    .ingredient-dialog .dialog-close { flex: 0 0 44px; }
+    .recipe-dialog-header > div, .recipe-add-ingredient label { min-width: 0; overflow-wrap: anywhere; }
+    .recipe-dialog-actions { flex-wrap: wrap; gap: 8px; }
+    .recipe-dialog-actions > button { flex: 1 1 120px; }
+    .recipe-dialog :is(button, select, input), .ingredient-dialog :is(button, select, input) { min-height: 44px; }
+    .recipe-dialog input[type='checkbox'] { min-height: 0; }
+    .recipe-dialog-header h2 { font-size: 1.15rem; }
+    .selection-grid { grid-template-columns: minmax(0, 1fr); }
+    .check-option input { flex: 0 0 auto; min-width: 0; }
+}

@@ -1,0 +1,22 @@
+/* The Admin dashboard rules provide the shared visual system. These bridges isolate
+   Cashier's existing shell/JS hooks without affecting its sidebar, POS or profile page. */
+body.cashier-dashboard { --primary-dark: #1F2937; --radius: 10px; --shadow: 0 2px 6px rgba(44,29,20,.025); font-family: Inter, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; }
+body.cashier-dashboard .topbar { background: #fff; border-bottom: 1px solid var(--line); box-shadow: none; }
+.cashier-dashboard .topbar > div:first-child > p { margin: 0; color: var(--muted); font-size: .875rem; font-weight: 500; line-height: 1.5; }
+.cashier-dashboard .app-page-content { padding: 24px 28px 40px; }
+.cashier-dashboard .cashier-dashboard-welcome { margin: 0; padding: 0; }
+.cashier-dashboard .cashier-profile-menu { flex: 0 1 auto; min-width: 0; }
+.cashier-dashboard .cashier-profile-menu > summary { max-width: 100%; }
+.cashier-dashboard .cashier-profile-menu .admin-header-details { flex: 1; }
+.cashier-dashboard .cashier-profile-dropdown { border-radius: 10px; box-shadow: 0 8px 28px rgba(45,30,20,.12); }
+.cashier-dashboard .cashier-profile-information strong { font-size: .9375rem; line-height: 1.4; }
+.cashier-dashboard .cashier-profile-information span { font-size: .8125rem; line-height: 1.4; }
+.cashier-dashboard [data-cashier-products-panel] { display: block; height: auto; min-height: 0; overflow: auto; }
+.cashier-dashboard .cashier-chart-money { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cashier-dashboard .table-shell { border-color: var(--line); }
+.cashier-dashboard .empty-panel { background: var(--bg); color: var(--muted); }
+@media (max-width: 900px) { .cashier-dashboard .app-page-content { padding-right: 24px; padding-left: 24px; padding-bottom: 32px; } }
+@media (max-width: 640px) { .cashier-dashboard .app-page-content { padding: 20px 16px 30px; } .cashier-dashboard .topbar > div:first-child > p { display: flex; } }
+
+.cashier-dashboard .sidebar-toggle { color: var(--c-coffee); }
+@media (max-width: 767px) { .cashier-dashboard .cashier-profile-menu > summary { min-height: 44px; } }

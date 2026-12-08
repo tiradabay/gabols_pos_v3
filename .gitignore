@@ -1,0 +1,47 @@
+﻿# Environment and credentials
+.env
+.env.*
+!.env.example
+config/database.local.php
+config/*.local.php
+*.pem
+*.key
+
+# Storage and runtime data
+/storage/*
+!/storage/.gitkeep
+*.log
+*.tmp
+
+# Database backups
+/backups/
+*.sql.gz
+*.bak
+*.dump
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+/.vscode/
+/.idea/
+
+# Local database exports
+/gabols_pos_v2*.sql
+
+# Runtime product uploads
+/public/uploads/products/*
+!/public/uploads/products/.htaccess
+
+# Local validation reports
+/runtime-validation-report.md
+
+# PHP dependencies
+/vendor/
+/public/uploads/products/*
+!/public/uploads/products/.htaccess

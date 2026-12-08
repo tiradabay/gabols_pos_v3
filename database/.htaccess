@@ -1,0 +1,2 @@
+# Development files are available to CLI tools, never direct web requests.
+Require all denied

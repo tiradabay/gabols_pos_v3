@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2F343B">
+    <title>Verify account | Gabol's Coffee &amp; More POS</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/login.css">
+    <link rel="stylesheet" href="../assets/css/recovery.css">
+</head>
+<body class="auth-body">
+    <main class="auth-shell">
+        <div class="brand-panel">
+            <img class="login-brand-logo" src="../assets/images/gabols-sidebar-logo.png" alt="Gabol's" width="866" height="288">
+            <h1>Coffee &amp; More</h1>
+            <p>Point-of-sale system for daily coffee and food operations.</p>
+        </div>
+        <section class="login-panel recovery-panel" aria-labelledby="recovery-title">
+            <div class="login-header">
+                <h2 id="recovery-title">Check your inbox</h2>
+                <p>Verify your recovery request.</p>
+            </div>
+            <ol class="recovery-steps" aria-label="Recovery steps">
+                <li><span class="recovery-step-number">1</span><span>Username</span></li>
+                <li aria-current="step"><span class="recovery-step-number">2</span><span>Verification code</span></li>
+                <li><span class="recovery-step-number">3</span><span>New password</span></li>
+            </ol>
+            <form id="recovery-form" class="login-form" method="post" action="otp.html">
+                <p class="recovery-copy">Enter the 6-digit code sent to the Administrator's recovery email.</p>
+                <label for="recovery-code">Verification code
+                    <input id="recovery-code" type="text" name="otp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required placeholder="000000" aria-describedby="otp-help">
+                </label>
+                <p class="recovery-footnote" id="otp-help">For your security, the code will expire after a short time.</p>
+                <div class="recovery-actions">
+                    <button class="primary-button" type="submit">Verify code</button>
+                    <a class="recovery-secondary" href="username.html">Use a different username</a>
+                    <a class="recovery-secondary" href="../login">Back to login</a>
+                </div>
+                <p id="recovery-message" role="status" aria-live="polite" hidden></p>
+            </form>
+        </section>
+    </main>
+    <script src="../assets/js/recovery.js" defer></script>
+</body>
+</html>

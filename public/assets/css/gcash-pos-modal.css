@@ -1,0 +1,54 @@
+.pos-gcash-dialog {
+    width: min(720px, calc(100% - 32px));
+    max-width: calc(100% - 32px);
+    height: min(850px, calc(100dvh - 40px));
+    max-height: calc(100dvh - 40px);
+    margin: auto;
+    padding: 0;
+    border: 1px solid #d5d7da;
+    border-radius: 12px;
+    color: #25282d;
+    background: #fff;
+    overflow: hidden;
+}
+.pos-gcash-dialog[open] { display: flex; flex-direction: column; }
+.pos-gcash-dialog::backdrop { background: rgb(24 26 29 / 55%); }
+.pos-gcash-dialog-header { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid #e1e3e6; }
+.pos-gcash-dialog-header h2 { margin: 0; font-size: 16px; font-weight: 600; }
+.pos-gcash-dialog-header button { min-height: 36px; white-space: nowrap; }
+.pos-gcash-dialog-status { margin: 0; padding: 18px; font-size: 14px; line-height: 1.6; }
+.pos-gcash-dialog iframe { display: block; width: 100%; min-height: 0; flex: 1 1 auto; border: 0; background: #fff; }
+.pos-gcash-dialog [hidden] { display: none !important; }
+.pos-receipt-dialog { width: min(520px, calc(100% - 32px)); }
+.pos-receipt-dialog .pos-receipt-retry { align-self: flex-start; margin: 0 18px 18px; }
+.pos-receipt-dialog .pos-receipt-close { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; border-radius: 7px; font-size: 22px; line-height: 1; }
+.pos-receipt-dialog .pos-receipt-close:hover { color: #70472b; border-color: #895b38; background: #f0f0f0; }
+.pos-receipt-dialog .pos-receipt-close:focus-visible { outline: 2px solid #895b38; outline-offset: 2px; }
+.cashier-body .pos-payment-button[aria-pressed="true"]:not(:disabled) { color: #fff; border-color: #70472b; background: #70472b; box-shadow: inset 0 0 0 1px #70472b; }
+.cashier-body .pos-payment-button[aria-pressed="true"]:not(:disabled):hover { color: #fff; background: #5d3923; }
+.cashier-body [data-payment-method-status].is-error { color: #a42f2f; }
+.cashier-checkout.cash-modal-embedded { margin: 0; background: #fff; }
+.cash-modal-embedded .payment-topbar { display: none; }
+.cashier-body.cashier-checkout.cash-modal-embedded .checkout-layout { display: block; width: 100%; max-width: none; margin: 0; padding: 0; }
+.cash-modal-embedded .checkout-layout > .payment-card { margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+.cash-modal-embedded .cash-payment { border-top: 1px solid #e1e3e6 !important; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) { width: min(880px, calc(100% - 32px)); height: min(720px, calc(100dvh - 40px)); font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .pos-gcash-dialog-header { align-items: flex-start; padding: 22px 26px 18px; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .cash-modal-eyebrow { margin: 0 0 6px; color: #895b38; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .pos-gcash-dialog-header h2 { font-size: 23px; font-weight: 700; letter-spacing: -.5px; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .cash-modal-reference { margin: 6px 0 0; color: #656970; font-size: 12px; overflow-wrap: anywhere; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .cash-modal-close { width: 34px; height: 34px; min-height: 34px; padding: 0; font-family: inherit; font-size: 22px; line-height: 1; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .cash-modal-footer { display: flex; flex: 0 0 auto; justify-content: space-between; gap: 12px; padding: 15px 26px; border-top: 1px solid #e1e3e6; background: #fff; }
+:is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .cash-modal-footer button { font-family: inherit; font-size: 13px; }
+@media (max-width: 480px) {
+    .pos-gcash-dialog { width: calc(100% - 16px); max-width: calc(100% - 16px); height: calc(100dvh - 24px); max-height: calc(100dvh - 24px); border-radius: 9px; }
+    .pos-gcash-dialog-header { padding: 10px 12px; gap: 8px; }
+    .pos-gcash-dialog-header h2 { font-size: 15px; }
+    .pos-gcash-dialog-header button { font-size: 12px; padding-inline: 10px; }
+    :is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .pos-gcash-dialog-header { padding: 18px; }
+    :is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .pos-gcash-dialog-header h2 { font-size: 20px; }
+    :is([data-cash-payment-dialog], [data-gcash-payment-dialog]) .cash-modal-footer { padding: 13px 18px; }
+}
+
+[data-gcash-payment-dialog] .gcash-modal-footer { justify-content: flex-start; align-items: center; }
+[data-gcash-payment-dialog] .gcash-footer-status { padding: 5px 9px; border: 1px solid #ded8cf; border-radius: 5px; color: #775b2b; background: #f5f2ed; font-size: 12px; font-weight: 600; }

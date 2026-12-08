@@ -1,0 +1,5 @@
+# Only the public application directory may be requested through Apache.
+# CLI scripts and PHP includes are unaffected by web-server access rules.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?!public(?:/|$)) - [F,L]
